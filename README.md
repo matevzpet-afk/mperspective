@@ -1,3 +1,3 @@
-# MPerspective
+# Moved
 
-Photography portfolio of Matevž Petavar, Ljubljana — https://matevzpet-afk.github.io/mperspective/
+https://mperspective.github.io/
